@@ -1,0 +1,20 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'CapDensity.cubicDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.zeroSideFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.scalarSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.weightedRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.logTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.momentReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.capRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.linearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.exponentialIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.densityTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapDensity.densityFromFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc14426.py) ===
+PASS 9 symbolic Gram matrices, flat sides, divergence and flux
+PASS support gap, square, primitive and endpoint identities
+PASS 186 exact marginal and density checks
